@@ -40,10 +40,10 @@ export default function Contact() {
                 }}
                 onMouseEnter={() => setHovered(true)}
                 onMouseLeave={() => setHovered(false)}
-                className="mt-8 inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-midnight-950 bg-volt-400 hover:bg-volt-300 hover:shadow-glow-cyan transition-all duration-300"
+                className="mt-8 inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-midnight-950 bg-volt-400 hover:bg-volt-300 hover:shadow-glow-cyan transition-all duration-300 whitespace-normal max-w-full"
               >
-                <Mail className="h-5 w-5" />
-                Email {CONTACT_EMAIL}
+                <Mail className="h-5 w-5 shrink-0" />
+                <span className="break-all">Email {CONTACT_EMAIL}</span>
               </button>
             </>
           )}

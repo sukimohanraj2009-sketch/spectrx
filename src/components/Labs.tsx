@@ -82,7 +82,7 @@ export default function Labs() {
               key={lab.title}
               className={`group glass-card relative overflow-hidden p-8 transition-all duration-500 hover:-translate-y-2 ${lab.theme.border}`}
             >
-              <div className={`absolute inset-0 ${lab.theme.pattern}`}>
+              <div className={`absolute inset-0 overflow-hidden rounded-2xl ${lab.theme.pattern}`}>
                 <div className="absolute -right-6 -top-6 h-40 w-40 opacity-100">{lab.svg}</div>
                 <div className="absolute -left-8 bottom-0 h-32 w-52 opacity-60">{lab.svg}</div>
               </div>
