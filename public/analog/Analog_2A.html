@@ -1,7 +1,63 @@
 <!doctype html><html data-theme="dark" data-sx-id="analog-2a"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <link rel="stylesheet" href="/spectrix-tokens.css" data-sx-injected>
 <link rel="stylesheet" href="/spectrix-shell.css" data-sx-injected>
-</head><body><button id="themeBtn" type="button" hidden tabindex="-1" aria-hidden="true" data-sx-suppressed>Theme: Auto</button>
+
+<style id="sx-skin">
+/* SPECTRIX unified lab skin — variables remap to spectrix-tokens.css. Visual only. */
+body.sx-lab{
+  --sx-accent:var(--sx-track-analog);
+  --bg:var(--sx-bg);
+  --bg2:var(--sx-midnight-800);
+  --panel:var(--sx-bg-raised);
+  --p2:var(--sx-midnight-700);
+  --line:var(--sx-border);
+  --ink:var(--sx-heading);
+  --mut:var(--sx-text-muted);
+  --cy:var(--sx-track-analog);
+  --or:#f97316;
+  --gr:#4ade80;
+  --rd:#f87171;
+  --svg:var(--sx-midnight-800);
+  --chip:var(--sx-midnight-700);
+  --btn:var(--sx-midnight-600);
+  --pri:#b45309;
+  --goodbg:rgba(74,222,128,.12);
+  --badbg:rgba(248,113,113,.12);
+  --ledoff:#475569;
+  font-family:var(--sx-font-sans);
+}
+[data-theme='light'] body.sx-lab{
+  --p2:#e2e8f0;
+  --cy:#b45309;
+  --or:#c2410c;
+  --gr:#15803d;
+  --rd:#dc2626;
+  --svg:#f8fafc;
+  --chip:#ffffff;
+  --btn:#e2e8f0;
+  --pri:#b45309;
+  --goodbg:rgba(21,128,61,.12);
+  --badbg:rgba(220,38,38,.10);
+  --ledoff:#94a3b8;
+}
+body.sx-lab h1,body.sx-lab h2,body.sx-lab h3{font-family:var(--sx-font-display);letter-spacing:-.01em}
+body.sx-lab td,body.sx-lab th{font-variant-numeric:tabular-nums}
+body.sx-lab .ctl b,body.sx-lab .rd b{font-family:var(--sx-font-mono);font-variant-numeric:tabular-nums}
+body.sx-lab .hero{background:linear-gradient(135deg,var(--sx-midnight-800),var(--sx-midnight-950));border:1px solid var(--sx-border);border-radius:var(--sx-radius-xl);padding:28px;color:var(--sx-heading)}
+body.sx-lab .hero h1{font-family:var(--sx-font-display)}
+body.sx-lab .hero p{color:var(--sx-text-secondary)}
+body.sx-lab .tag{color:var(--sx-amber-300);font-family:var(--sx-font-mono);letter-spacing:.3em;text-transform:uppercase}
+body.sx-lab button.on,body.sx-lab button.pri{background:var(--pri);border-color:var(--sx-track-analog);color:#fff}
+body.sx-lab .sx-hero-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;padding:0}
+body.sx-lab .sx-hero-pills span{font-family:var(--sx-font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;border:1px solid var(--sx-border);background:color-mix(in srgb,var(--sx-bg-raised) 70%,transparent);color:var(--sx-text-secondary)}
+[data-theme='light'] body.sx-lab .hero{background:linear-gradient(135deg,#ffffff,#eef2f7)}
+[data-theme='light'] body.sx-lab .hero p{color:#334155}
+[data-theme='light'] body.sx-lab .tag{color:#92400e}
+@media (max-width:640px){body.sx-lab .hero{padding:20px}}
+@media (prefers-reduced-motion:reduce){body.sx-lab *{transition:none!important;animation:none!important}}
+</style>
+<style id="sx-2a-fonts">body.sx-lab #studyMatBar{font-family:var(--sx-font-mono)}body.sx-lab{font-family:var(--sx-font-sans)}body.sx-lab .t1,body.sx-lab .t2,body.sx-lab .tn,body.sx-lab .frl,body.sx-lab .axt{font-family:var(--sx-font-sans)}</style>
+</head><body class="sx-lab"><button id="themeBtn" type="button" hidden tabindex="-1" aria-hidden="true" data-sx-suppressed>Theme: Auto</button>
 <div class="sx-shell" data-track="analog" data-sx-injected>
   <header class="sx-header">
     <div class="sx-header-inner">
