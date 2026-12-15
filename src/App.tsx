@@ -1,3 +1,4 @@
+import Spectra from "./Spectra";
 import Navbar from '@/components/Navbar';
 import { TEAM, CONTACT_EMAIL, INSTITUTION, EVENT } from '@/data/site';
 import Hero from '@/components/Hero';
