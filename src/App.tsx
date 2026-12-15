@@ -1,4 +1,3 @@
-import Spectra from "./Spectra";
 import Navbar from '@/components/Navbar';
 import { TEAM, CONTACT_EMAIL, INSTITUTION, EVENT } from '@/data/site';
 import Hero from '@/components/Hero';
@@ -13,7 +12,6 @@ function App() {
   return (
     <div className="min-h-screen bg-midnight-950">
       <Navbar />
-      <Spectra />
       <main>
         <Hero />
         <Labs />
